@@ -1,14 +1,17 @@
 # governance-sandbox
 
 <!-- opendevs-badges:start -->
-[![Lifecycle: Lab](https://img.shields.io/badge/Lifecycle-Lab-eab308?style=flat)](README.md)
+[![Lifecycle: Archive](https://img.shields.io/badge/Lifecycle-Archive-6b7280?style=flat)](README.md)
 [![CI](https://github.com/MosslandOpenDevs/governance-sandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/MosslandOpenDevs/governance-sandbox/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-64748b?style=flat)](LICENSE)
 <!-- opendevs-badges:end -->
 
 > A deterministic pre-mortem for governance proposals — it surfaces the questions to ask *before* a vote. It is not a prediction of how the vote will go.
 
-**Status: Labs / Experimental.** Maintainer: MosslandOpenDevs. Next review: **2026-10-12** — the repo is graduated, kept in Labs, or archived based on real usage by then. See [docs/ROADMAP.md](docs/ROADMAP.md) for the validation gate.
+> [!IMPORTANT]
+> **Archived (December 2026).** This repository is read-only and no longer maintained. The 90-day validation gate set on 2026-07-14 was not met: by the 2026-10-12 review date the tool had not been applied to a real governance proposal, and its output still does not depend on the proposal body. As [docs/ROADMAP.md](docs/ROADMAP.md) said it would be in that case, the project is archived. The code stays available under the MIT license and can be forked.
+
+**Status: Archived.** Previously Labs / Experimental (2026-03 to 2026-12). The text below describes the tool as it was at the last change and is kept for reference.
 
 `governance-sandbox` is a small command-line tool that turns one governance proposal plus a stakeholder list into a structured decision memo (JSON + Markdown + HTML). It is a **deterministic authoring aid**: given the same inputs it always produces the same output. The current MVP runs entirely locally, and its phase-one focus is deliberately narrow — **scenario-file input (JSON/YAML) → a regenerated Markdown/HTML/JSON report bundle**.
 

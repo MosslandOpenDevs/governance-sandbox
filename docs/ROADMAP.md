@@ -1,5 +1,9 @@
 # Roadmap and validation gate
 
+> **Outcome (December 2026): archived.** The gate below was not met. No application to a
+> real proposal was recorded by 2026-10-12, so the repository was archived as this document
+> said it would be. Nothing below is planned work any more.
+
 This roadmap reflects an owner review (2026-07-14). The guiding decision: **do not add
 features yet.** Park the project as Labs / Experimental, tell the truth about what it is
 (a deterministic pre-mortem, not a simulation), and earn the right to keep going by proving
