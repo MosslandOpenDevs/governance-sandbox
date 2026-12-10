@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Archived
+- **Repository archived (2026-12).** The 2026-10-12 validation gate was not met (no recorded
+  use on a real proposal), so the project is closed as the roadmap stated. README badge and
+  status line now say Archive.
+
 ### Changed
 - **Truth Reset of positioning.** README and package description now describe the tool
   honestly as a *deterministic governance-proposal pre-mortem (Labs / Experimental)*
